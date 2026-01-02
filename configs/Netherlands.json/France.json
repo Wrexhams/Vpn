@@ -1,0 +1,2 @@
+vless://e8d7c6b5-a4b3-4250-9c1d-2e3f4a5b6c7d@nl01.neonvpn.org:443?type=grpc&serviceName=YouTubeService&security=tls&sni=www.youtube.com&fp=chrome&alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision#🇳🇱+Netherlands+NeonVPN
+vless://f9e8d7c6-b5a4-4361-8d2e-3f4a5b6c7d8e@fr01.neonvpn.org:443?type=ws&path=%2Fapi%2Fv1%2Flive&host=www.netflix.com&security=tls&sni=www.netflix.com&fp=firefox&alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision#🇫🇷+France+NeonVPN
